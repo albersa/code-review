@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-05T06:34:13.365296Z",
+  "_captured_run_id": "r_4bf615914f664990bd572402c2ee1799",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT fmtparticipant defined",
+    "NOTE: FORMAT fmtstrats defined (4 ranges).",
+    "NOTE: The data set WORK.PCP_MOCK has 7 observations and 9 variables.",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
