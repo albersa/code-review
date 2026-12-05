@@ -1,0 +1,132 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          ***************************************************
+5          *******    Title: Formats for MT PCP Survey  ******
+6          *******    Date Updated: July 25, 2022       ******
+7          *******    Coder: Alexandria Albers          ******
+8          **************************************************;
+9
+10
+11
+12         proc format;
+13         value fmtparticipant
+14         0 = "Non participant"
+15         1 = "Participant";
+16         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtparticipant defined (2 ranges).
+17
+18         proc format;
+19         value fmttakensurvey
+20         0 = "No"
+21         1 = "Yes";
+22         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmttakensurvey defined (2 ranges).
+23
+24
+25         proc format;
+26         value fmtonlineorpaper
+27         1 = "Paper"
+28         2 = "Online";
+29         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtonlineorpaper defined (2 ranges).
+30
+31
+32         proc format;
+33         value fmtbarriers
+34         1 = "somewhat or major barrier"
+35         2 = "not much or def not a barrier"
+36         . = "."
+37         other = "miscoded";
+38         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtbarriers defined (4 ranges).
+39
+40         proc format;
+41         value fmtpercparents
+42         1 = "50% or less"
+43         2 = "more than 50%"
+44         . = "."
+45         other = "miscoded";
+46         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtpercparents defined (4 ranges).
+47
+48         proc format;
+49         value fmtconcerns
+50         1 = "a lot or somewhat"
+51         2 = " a little or not at all"
+52         . = " . "
+53         other = "miscoded";
+54         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtconcerns defined (4 ranges).
+55
+56         proc format;
+57         value fmtagreedisagree
+58         1 = "somewhat or strongly agree"
+59         2 = "neutral, somewhat, or strongly disagree"
+60         . = "."
+61         other = "miscoded";
+62         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtagreedisagree defined (4 ranges).
+63
+64         proc format;
+65         value fmtconfidence
+66         1 = "very or somewhat confident"
+67         2 = "neutral, very or somewhat unconfident"
+68         . = "."
+69         other= "miscoded";
+70         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtconfidence defined (4 ranges).
+71
+72
+73         proc format;
+74         value fmtstrats
+75         1 = "very or somewhat effective"
+76         2 = "neutral, somewhat ineff, or not at all effective"
+77         . = "."
+78         other = "miscoded";
+79         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT fmtstrats defined (4 ranges).
+80
+81
+82         /* caller: apply the formats above to a few mock survey responses */
+83         data work.pcp_mock;
+84           input participant takensurvey onlineorpaper barriers percparents concerns agreedisagree confidence strats;
+85           datalines;
+93         ;
+94         run;
+NOTE: DATA WORK.PCP_MOCK
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.PCP_MOCK has 7 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+95
+96         proc freq data=work.pcp_mock;
+97           tables participant takensurvey onlineorpaper barriers percparents concerns agreedisagree confidence strats / missing;
+98           format participant fmtparticipant. takensurvey fmttakensurvey. onlineorpaper fmtonlineorpaper.
+99                  barriers fmtbarriers. percparents fmtpercparents. concerns fmtconcerns.
+100                 agreedisagree fmtagreedisagree. confidence fmtconfidence. strats fmtstrats.;
+101        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,65 @@
+                                                   The Jenner System              06:34 Saturday, December 5, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                      Cumulative    Cumulative
+                          participant        Frequency     Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          Non participant           1       14.29             1        14.29
+                          Participant               6       85.71             7       100.00
+
+                                                                    Cumulative    Cumulative
+                            takensurvey    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            No                    1       14.29             1        14.29
+                            Yes                   6       85.71             7       100.00
+
+                                                                     Cumulative    Cumulative
+                           onlineorpaper    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           .                       1       14.29             1        14.29
+                           Paper                   3       42.86             4        57.14
+                           Online                  3       42.86             7       100.00
+
+                                                                             Cumulative    Cumulative
+                   barriers                         Frequency     Percent     Frequency      Percent
+                   ----------------------------------------------------------------------------------
+                   .                                       2       28.57             2        28.57
+                   somewhat or major barrier               2       28.57             4        57.14
+                   not much or def not a barrier           2       28.57             6        85.71
+                   miscoded                                1       14.29             7       100.00
+
+                                                                     Cumulative    Cumulative
+                           percparents      Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           .                       1       14.29             1        14.29
+                           50% or less             3       42.86             4        57.14
+                           more than 50%           3       42.86             7       100.00
+
+                                                                          Cumulative    Cumulative
+                      concerns                   Frequency     Percent     Frequency      Percent
+                      ----------------------------------------------------------------------------
+                      .                                 1       14.29             1        14.29
+                      a lot or somewhat                 3       42.86             4        57.14
+                       a little or not at all           3       42.86             7       100.00
+
+                                                                                  Cumulative    Cumulative
+              agreedisagree                              Frequency     Percent     Frequency      Percent
+              --------------------------------------------------------------------------------------------
+              .                                                 1       14.29             1        14.29
+              somewhat or strongly agree                        3       42.86             4        57.14
+              neutral, somewhat, or strongly disagree           3       42.86             7       100.00
+
+                                                                                 Cumulative    Cumulative
+               confidence                               Frequency     Percent     Frequency      Percent
+               ------------------------------------------------------------------------------------------
+               .                                               1       14.29             1        14.29
+               very or somewhat confident                      3       42.86             4        57.14
+               neutral, very or somewhat unconfident           3       42.86             7       100.00
+
+                                                                                      Cumulative    Cumulative
+         strats                                              Frequency     Percent     Frequency      Percent
+         -----------------------------------------------------------------------------------------------------
+         .                                                          1       14.29             1        14.29
+         very or somewhat effective                                 3       42.86             4        57.14
+         neutral, somewhat ineff, or not at all effective           3       42.86             7       100.00

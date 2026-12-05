@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pcp_survey_formats",
+  "source_file": "PCP survey formats.sas",
+  "source_blob_sha": "48257ec91f68381b3e6eacb7328db9cdbb0dae75",
+  "source_commit": "b323d5cbfc9475d8bc7b9e3836d7de7f5004bca7",
+  "notes": "Nine PROC FORMAT value formats, unmodified; a short appended caller builds 7 mock survey rows and applies the formats in PROC FREQ."
+}
